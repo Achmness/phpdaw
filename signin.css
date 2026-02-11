@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e6e6e6;
+}
+
+.container {
+    width: 300px;
+    margin: 120px auto;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    justify-content: center;
+    align-items: center;
+    background: #2196F3;
+    color: white;
+    font-size: 15px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+}
+.pass{
+    width: 270px;
+}
+.email{
+    width: 270px;
+}
+
+button:hover {
+    background: #1e88e5;
+}
+
+.msg {
+    color: red;
+}
