@@ -1,12 +1,12 @@
 body {
     font-family: Arial, sans-serif;
-    background: #f2f2f2;
+    background:#f2f2f2;
 }
 
 .container {
     width: 300px;
     margin: 100px auto;
-    background: white;
+    background: #EFE1C6;
     padding: 20px;
     text-align: center;
     border-radius: 8px;
@@ -18,30 +18,42 @@ input {
     margin: 8px 0;
 }
 
+h2{
+    color: #F6B321;
+}
+
+p{
+    color: #F6B321;
+}
+
+a{
+    color: #F6B321;
+}
+
 button {
-    width: 100%;
+    width: 100%;    
     padding: 10px;
-    background: #2196F3;
-    color: white;
+    background: #AE5800;
+    color:  #F6B321;
     font-size: 15px;
     border-radius: 15px;
     border: none;
     cursor: pointer;
 }
 
-.username{
+.usernamein{
     width: 270px;
 }
-.email{
+.emailin{
     width: 270px;
 }
-.password{
+.passwordin{
     width: 270px;
     
 }
 
 button:hover {
-    background: #1e88e5;
+    background: #AE5800;
 }
 
 .msg {

@@ -45,8 +45,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <h2>Sign In</h2>
 
     <form method="POST">
-        <input class ="email" type="email" name="email" placeholder="Email">
-        <input class ="pass" type="password" name="password" placeholder="Password">
+        <input class ="emailin" type="email" name="email" placeholder="Email">
+        <input class ="passin" type="password" name="password" placeholder="Password">
         <br><button type="submit">Sign in</button><br>
     </form>
 

@@ -39,9 +39,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <h2>Sign Up</h2>
 
     <form method="POST">
-        <input class="username" type="text" name="username" placeholder="Username">
-        <input class="email" type="email" name="email" placeholder="Email">
-        <input class="password" type="password" name="password" placeholder="Password">
+        <input class="usernamein" type="text" name="username" placeholder="Username">
+        <input class="emailin" type="email" name="email" placeholder="Email">
+        <input class="passwordin" type="password" name="password" placeholder="Password">
         <button type="submit">Create Account</button>
     </form>
 
